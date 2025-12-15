@@ -1,0 +1,1 @@
+curl --request GET 'https://api.github.com/users/ahmed-aden/events'
